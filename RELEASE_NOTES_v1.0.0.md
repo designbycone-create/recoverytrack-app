@@ -6,8 +6,8 @@ The first public release of **RecoveryTrack**, the free, private Android recover
 - Free to use. No account, no ads.
 - Private by design: your personal entries stay on your device (offline-first).
 - 18+ onboarding check.
-- **Live in-app meeting search**: find meetings by city, state, or ZIP without leaving the app.
-- Quick links to crisis support, including 988 (US and Canada).
+- **Live in-app meeting search**: search for meetings by city and state without leaving the app, powered by the recoverytrack.org meeting directory.
+- Links to crisis support resources, including 988.
 
 ## Download
 - Direct APK: https://github.com/designbycone-create/recoverytrack-app/releases/download/v1.0.0/RecoveryTrack.apk
